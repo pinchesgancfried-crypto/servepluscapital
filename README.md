@@ -4,4 +4,4 @@ Website for servepluscapital.com, a commercial mortgage brokerage.
 
 Static site: `index.html` plus `images/`. Deployed with Cloudflare Pages (no build step).
 
-Photos: Gautam Krishnan and Phil Desforges on Unsplash (Unsplash License).
+Photos: Gautam Krishnan, Phil Desforges, Claus Pescha and Bernd Dittrich on Unsplash (Unsplash License).
