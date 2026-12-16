@@ -8,28 +8,92 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>ServePlus Capital | Commercial Mortgage Brokerage</title>
 <meta name="description" content="ServePlus Capital sources and negotiates commercial real estate financing across banks, credit unions, life companies, agency and private lenders.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
+<link rel="canonical" href="https://servepluscapital.com/">
+<meta name="theme-color" content="#071626">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ServePlus Capital">
+<meta property="og:title" content="ServePlus Capital | Commercial Mortgage Brokerage">
+<meta property="og:description" content="Commercial real estate financing for investors and business owners. Based in Brooklyn, NY.">
+<meta property="og:url" content="https://servepluscapital.com/">
+<meta property="og:image" content="https://servepluscapital.com/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/skyline-dusk.webp" as="image">
 <style>
 body{margin:0;background:#FAFAF7}
 a{color:#0B1F33}a:hover{color:#7A5C2E}
 input,select,textarea{font:inherit}
-.spHero{background:linear-gradient(90deg,rgba(11,31,51,0.96) 0%,rgba(11,31,51,0.82) 42%,rgba(11,31,51,0.45) 100%),linear-gradient(0deg,rgba(7,22,38,0.7) 0%,rgba(7,22,38,0) 40%),url(images/skyline-dusk.jpg) center 62%/cover no-repeat}
-.spProcess{background:linear-gradient(rgba(11,31,51,0.93),rgba(11,31,51,0.9)),url(images/skyline-day.jpg) center 40%/cover no-repeat}
-.spDocks{background:url(images/warehouse-docks.jpg) 60% center/cover no-repeat}
-.spAerial{background:linear-gradient(rgba(7,22,38,0.78),rgba(7,22,38,0.82)),url(images/warehouse-aerial.jpg) center 35%/cover no-repeat}
-.spAbout{background:url(images/glass-towers.jpg) center/cover no-repeat}
+.spHero{background:linear-gradient(90deg,rgba(11,31,51,0.96) 0%,rgba(11,31,51,0.82) 42%,rgba(11,31,51,0.45) 100%),linear-gradient(0deg,rgba(7,22,38,0.7) 0%,rgba(7,22,38,0) 40%),url(images/skyline-dusk.webp) center 62%/cover no-repeat}
+.spProcess{background:linear-gradient(rgba(11,31,51,0.93),rgba(11,31,51,0.9)),url(images/skyline-day.webp) center 40%/cover no-repeat}
+.spDocks{background:url(images/warehouse-docks.webp) 60% center/cover no-repeat}
+.spAerial{background:linear-gradient(rgba(7,22,38,0.78),rgba(7,22,38,0.82)),url(images/warehouse-aerial.webp) center 35%/cover no-repeat}
+.spAbout{background:url(images/glass-towers.webp) center/cover no-repeat}
 </style>
-<style>html{scroll-behavior:smooth}*{box-sizing:border-box}</style>
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4.woff2) format("woff2");font-weight:200 900;font-display:swap}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+h1,h2,h3{text-wrap:balance}
+.nw{white-space:nowrap}
+nav a:not(.cta):hover,footer a:hover{color:#C9A76A!important}
+.cta,.btn,button{transition:filter .15s}
+.cta:hover,.btn:hover,button:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid #C9A76A;outline-offset:3px}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #0B1F33;outline-offset:0}
+input,select,textarea{width:100%;border-radius:0}
+form.deal{grid-template-columns:1fr 1fr!important}
+.skip{position:absolute;left:-999px;top:0;z-index:9;background:#C9A76A;color:#0B1F33;padding:12px 20px}
+.skip:focus{left:0}
+@media(max-width:1000px){
+ .aboutPhoto{max-width:none!important}
+ .spAbout{min-height:380px!important}
+}
+@media(max-width:640px){
+ .spHero{background:linear-gradient(rgba(11,31,51,.86),rgba(11,31,51,.8)),url(images/skyline-dusk.webp) center/cover no-repeat}
+ .bar{gap:4px 18px!important}
+ .wrap{padding-left:20px!important;padding-right:20px!important}
+ .tag{display:none}
+ nav.wrap{display:grid!important;grid-template-columns:auto auto auto;gap:18px 12px!important;padding-top:20px!important;padding-bottom:18px!important}
+ nav .links{display:contents!important}
+ nav .brand{grid-column:1/3;gap:10px!important}
+ nav .brand svg{width:40px;height:40px}
+ nav .brand span span:first-child{font-size:23px!important}
+ nav .cta{order:-1;justify-self:end;padding:11px 14px!important;white-space:nowrap;font-size:14px}
+ nav .brand{order:-2}
+ nav .links a:not(.cta){padding:6px 0}
+ nav .links a:nth-child(2){justify-self:center}
+ nav .links a:nth-child(3){justify-self:end}
+ #top-hero{padding-top:72px!important;padding-bottom:88px!important}
+ .sec{padding-top:72px!important;padding-bottom:72px!important}
+ #loans{padding-bottom:64px!important}
+ .spot{padding-bottom:72px!important}
+ .spDocks{min-height:260px!important}
+ .spotText{padding:40px 28px!important}
+ .spAbout{min-height:320px!important}
+ .btn{display:block!important;width:100%;text-align:center}
+ .btnrow{width:100%}
+ form.deal{grid-template-columns:1fr!important;padding:28px 20px!important}
+ form.deal button{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FinancialService","name":"ServePlus Capital","url":"https://servepluscapital.com/","image":"https://servepluscapital.com/images/share.jpg","description":"Commercial mortgage brokerage based in Brooklyn, NY.","telephone":"+1-929-813-2468","email":"info@servepluscapital.com","address":{"@type":"PostalAddress","addressLocality":"Brooklyn","addressRegion":"NY","addressCountry":"US"},"founder":{"@type":"Person","name":"Pinches Gancfried"}}
+</script>
 </head>
-<body>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
 <div style="font-family: Inter, system-ui, sans-serif; color: #0B1F33; background: #FAFAF7; line-height: 1.6; font-size: 17px">
 
   <!-- UTILITY BAR -->
   <div style="background: #071626; color: #A9B6C4; font-size: 13px; letter-spacing: 0.02em">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 10px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px">
-      <span>Commercial Real Estate Financing</span>
-      <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="wrap" style="max-width: 1240px; margin: 0 auto; padding: 10px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px">
+      <span class="tag">Commercial Real Estate Financing</span>
+      <div class="bar" style="display: flex; flex-wrap: wrap; gap: 24px">
         <a href="tel:+19298132468" style="color: #E6EBF0; text-decoration: none">(929) 813-2468</a>
         <a href="mailto:info@servepluscapital.com" style="color: #E6EBF0; text-decoration: none">info@servepluscapital.com</a>
       </div>
@@ -39,23 +103,23 @@ input,select,textarea{font:inherit}
   <!-- HEADER + HERO -->
   <header style="position: relative; overflow: hidden; background: #0B1F33; color: #F4F1EA">
     <div class="spHero" aria-hidden="true" style="position: absolute; inset: 0"></div>
-    <nav aria-label="Main" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 26px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid rgba(244,241,234,0.12)">
-      <a href="#top" style="display: flex; align-items: center; gap: 14px; color: #F4F1EA; text-decoration: none">
+    <nav aria-label="Main" class="wrap" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 26px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid rgba(244,241,234,0.12)">
+      <a href="#top" class="brand" aria-label="ServePlus Capital, home" style="display: flex; align-items: center; gap: 14px; color: #F4F1EA; text-decoration: none">
         <svg width="46" height="46" viewBox="0 0 120 120" aria-hidden="true"><rect x="6" y="14" width="74" height="20" fill="#F4F1EA"></rect><rect x="6" y="14" width="20" height="50" fill="#F4F1EA"></rect><rect x="6" y="50" width="108" height="20" fill="#F4F1EA"></rect><rect x="94" y="50" width="20" height="56" fill="#F4F1EA"></rect><rect x="6" y="86" width="108" height="20" fill="#F4F1EA"></rect><rect x="46" y="0" width="14" height="120" fill="#C9A76A"></rect><rect x="98" y="2" width="10" height="30" fill="#C9A76A"></rect><rect x="88" y="12" width="30" height="10" fill="#C9A76A"></rect></svg>
         <span style="display: flex; flex-direction: column; line-height: 1.05">
           <span style="font-family: Inter, system-ui, sans-serif; font-weight: 700; font-size: 27px; letter-spacing: -0.02em">ServePlus</span>
           <span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.42em; text-transform: uppercase; color: #C9A76A; margin-top: 5px">Capital</span>
         </span>
       </a>
-      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px">
+      <div class="links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px">
         <a href="#loans" style="color: #D3DBE3; text-decoration: none">Financing</a>
         <a href="#process" style="color: #D3DBE3; text-decoration: none">Process</a>
         <a href="#about" style="color: #D3DBE3; text-decoration: none">About</a>
-        <a href="#quote" style="background: #C9A76A; color: #0B1F33; text-decoration: none; padding: 13px 22px; font-weight: 600; letter-spacing: 0.02em">Contact Us</a>
+        <a href="#quote" class="cta" style="background: #C9A76A; color: #0B1F33; text-decoration: none; padding: 13px 22px; font-weight: 600; letter-spacing: 0.02em">Contact Us</a>
       </div>
     </nav>
 
-    <section id="top" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 140px 32px 180px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-end">
+    <section id="top-hero" class="wrap" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 140px 32px 180px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-end">
       <div style="flex: 999 1 560px; min-width: 0">
         <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 28px">
           <span style="width: 40px; height: 1px; background: #C9A76A"></span>
@@ -64,16 +128,17 @@ input,select,textarea{font:inherit}
         <h1 style="margin: 0 0 28px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(42px, 5.4vw, 72px); line-height: 1.04; letter-spacing: -0.015em">Serving your deal.<br>Plus the capital to close it.</h1>
         <p style="margin: 0 0 40px; font-size: 19px; color: #C3CDD7; max-width: 580px">ServePlus Capital sources and negotiates commercial real estate financing across banks, credit unions, life companies, agency and private lenders — so you close on the right terms, not just the first offer.</p>
         <div style="display: flex; flex-wrap: wrap; gap: 14px">
-          <a href="#quote" style="background: #C9A76A; color: #0B1F33; text-decoration: none; padding: 17px 30px; font-weight: 600; letter-spacing: 0.02em">Request a loan quote</a>
-          <a href="tel:+19298132468" style="border: 1px solid rgba(244,241,234,0.4); color: #F4F1EA; text-decoration: none; padding: 16px 28px; font-weight: 600">Speak with us · (929) 813-2468</a>
+          <a href="#quote" class="btn" style="background: #C9A76A; color: #0B1F33; text-decoration: none; padding: 17px 30px; font-weight: 600; letter-spacing: 0.02em">Request a loan quote</a>
+          <a href="tel:+19298132468" class="btn" style="border: 1px solid rgba(244,241,234,0.4); color: #F4F1EA; text-decoration: none; padding: 16px 28px; font-weight: 600"><span class="nw">Call (929) 813-2468</span></a>
         </div>
       </div>
     </section>
   </header>
 
+  <main id="main">
   <!-- CAPITAL SOURCES -->
   <section aria-label="Capital sources" style="background: #FFFFFF; border-bottom: 1px solid #E7E3D9">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px">
+    <div class="wrap" style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px">
       <span style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #7A5C2E; font-weight: 600">Capital sources</span>
       
         <span style="font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; color: #2B3A4A">Banks</span>
@@ -94,7 +159,7 @@ input,select,textarea{font:inherit}
   </section>
 
   <!-- FINANCING -->
-  <section id="loans" style="max-width: 1240px; margin: 0 auto; padding: 112px 32px 96px">
+  <section id="loans" class="wrap sec" style="max-width: 1240px; margin: 0 auto; padding: 112px 32px 96px">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 56px">
       <div style="max-width: 640px">
         <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: #7A5C2E; font-weight: 600">Financing</p>
@@ -112,13 +177,13 @@ input,select,textarea{font:inherit}
       
         <div style="padding: 32px 30px 36px; border-right: 1px solid #D9D2C3; border-bottom: 1px solid #D9D2C3; background: #FFFFFF">
           <div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 15px; color: #7A5C2E; margin-bottom: 18px">02</div>
-          <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">Retail & Mixed-Use</h3>
+          <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">Retail &amp; Mixed-Use</h3>
           <p style="margin: 0; font-size: 15px; color: #4D5966">Neighborhood centers, single-tenant net lease and storefront-with-residential assets.</p>
         </div>
       
         <div style="padding: 32px 30px 36px; border-right: 1px solid #D9D2C3; border-bottom: 1px solid #D9D2C3; background: #FFFFFF">
           <div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 15px; color: #7A5C2E; margin-bottom: 18px">03</div>
-          <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">Office & Medical</h3>
+          <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">Office &amp; Medical</h3>
           <p style="margin: 0; font-size: 15px; color: #4D5966">Investor and owner-occupied office, medical office and flex properties.</p>
         </div>
       
@@ -130,7 +195,7 @@ input,select,textarea{font:inherit}
       
         <div style="padding: 32px 30px 36px; border-right: 1px solid #D9D2C3; border-bottom: 1px solid #D9D2C3; background: #FFFFFF">
           <div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 15px; color: #7A5C2E; margin-bottom: 18px">05</div>
-          <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">SBA 7(a) & 504</h3>
+          <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">SBA 7(a) &amp; 504</h3>
           <p style="margin: 0; font-size: 15px; color: #4D5966">Lower-down-payment financing for operating businesses buying or building their facility.</p>
         </div>
       
@@ -148,7 +213,7 @@ input,select,textarea{font:inherit}
       
         <div style="padding: 32px 30px 36px; border-right: 1px solid #D9D2C3; border-bottom: 1px solid #D9D2C3; background: #FFFFFF">
           <div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 15px; color: #7A5C2E; margin-bottom: 18px">08</div>
-          <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">Hospitality & Specialty</h3>
+          <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">Hospitality &amp; Specialty</h3>
           <p style="margin: 0; font-size: 15px; color: #4D5966">Hotels, self-storage and other special-purpose properties.</p>
         </div>
       
@@ -156,12 +221,12 @@ input,select,textarea{font:inherit}
   </section>
 
   <!-- INDUSTRIAL SPOTLIGHT -->
-  <section aria-label="Industrial and logistics financing" style="max-width: 1240px; margin: 0 auto; padding: 0 32px 112px">
+  <section aria-label="Industrial and logistics financing" class="wrap spot" style="max-width: 1240px; margin: 0 auto; padding: 0 32px 112px">
     <div style="display: flex; flex-wrap: wrap; background: #0B1F33; color: #F4F1EA">
       <div class="spDocks" role="img" aria-label="Modern warehouse with numbered loading dock doors" style="flex: 1 1 460px; min-width: 0; min-height: 440px"></div>
-      <div style="flex: 1 1 420px; min-width: 0; padding: 56px 52px">
+      <div class="spotText" style="flex: 1 1 420px; min-width: 0; padding: 56px 52px">
         <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: #C9A76A; font-weight: 600">Industrial &amp; logistics</p>
-        <h3 style="margin: 0 0 18px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 38px); line-height: 1.12">Financing for warehouses, distribution and flex space</h3>
+        <h2 style="margin: 0 0 18px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 38px); line-height: 1.12">Financing for warehouses, distribution and flex space</h2>
         <p style="margin: 0 0 24px; color: #C3CDD7">Industrial is one of the most actively financed property types today. We match each deal with lenders that understand tenant credit, clear heights, dock ratios and lease structure.</p>
         <ul style="list-style: none; margin: 0 0 32px; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
           <li style="display: flex; gap: 12px"><span style="width: 14px; height: 1px; background: #C9A76A; margin-top: 12px; flex: none"></span>Acquisition of single- and multi-tenant warehouses</li>
@@ -169,14 +234,14 @@ input,select,textarea{font:inherit}
           <li style="display: flex; gap: 12px"><span style="width: 14px; height: 1px; background: #C9A76A; margin-top: 12px; flex: none"></span>Refinance and cash-out on stabilized industrial</li>
           <li style="display: flex; gap: 12px"><span style="width: 14px; height: 1px; background: #C9A76A; margin-top: 12px; flex: none"></span>Bridge capital for lease-up or repositioning</li>
         </ul>
-        <a href="#quote" style="display: inline-block; background: #C9A76A; color: #0B1F33; text-decoration: none; padding: 15px 26px; font-weight: 600; letter-spacing: 0.02em">Submit an industrial deal</a>
+        <a href="#quote" class="btn" style="display: inline-block; background: #C9A76A; color: #0B1F33; text-decoration: none; padding: 15px 26px; font-weight: 600; letter-spacing: 0.02em">Submit an industrial deal</a>
       </div>
     </div>
   </section>
 
   <!-- PROCESS -->
   <section id="process" class="spProcess" style="color: #F4F1EA">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
+    <div class="wrap sec" style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
       <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: #C9A76A; font-weight: 600">Process</p>
       <h2 style="margin: 0 0 64px; max-width: 680px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1">A disciplined path from first call to funding</h2>
       <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
@@ -195,7 +260,7 @@ input,select,textarea{font:inherit}
         
           <li style="border-top: 1px solid rgba(244,241,234,0.25); padding-top: 28px">
             <div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 44px; line-height: 1; color: #C9A76A; margin-bottom: 20px">03</div>
-            <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">Marketing & negotiation</h3>
+            <h3 style="margin: 0 0 10px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px">Marketing &amp; negotiation</h3>
             <p style="margin: 0; font-size: 15px; color: #C3CDD7">We take the deal to the right lenders, compare term sheets and negotiate the best structure.</p>
           </li>
         
@@ -211,8 +276,8 @@ input,select,textarea{font:inherit}
 
   <!-- ABOUT -->
   <section id="about" style="background: #FFFFFF; border-top: 1px solid #E7E3D9">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; gap: 72px; align-items: stretch">
-      <div style="flex: 1 1 360px; min-width: 0; max-width: 480px; display: flex; flex-direction: column">
+    <div class="wrap sec" style="max-width: 1240px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; gap: 72px; align-items: stretch">
+      <div class="aboutPhoto" style="flex: 1 1 360px; min-width: 0; max-width: 480px; display: flex; flex-direction: column">
         <div class="spAbout" role="img" aria-label="Glass office towers viewed from street level" style="flex: 1 1 auto; min-height: 520px"></div>
         <div style="background: #0B1F33; color: #F4F1EA; padding: 28px 32px; display: flex; align-items: center; gap: 20px">
           <div style="width: 56px; height: 56px; flex: none; border: 1px solid #C9A76A; display: flex; align-items: center; justify-content: center; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; font-weight: 600; color: #C9A76A">PG</div>
@@ -245,8 +310,8 @@ input,select,textarea{font:inherit}
           </div>
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 44px">
-          <a href="#quote" style="background: #0B1F33; color: #F4F1EA; text-decoration: none; padding: 16px 28px; font-weight: 600; letter-spacing: 0.02em">Discuss your financing</a>
-          <a href="tel:+19298132468" style="border: 1px solid #0B1F33; color: #0B1F33; text-decoration: none; padding: 15px 26px; font-weight: 600">(929) 813-2468</a>
+          <a href="#quote" class="btn" style="background: #0B1F33; color: #F4F1EA; text-decoration: none; padding: 16px 28px; font-weight: 600; letter-spacing: 0.02em">Discuss your financing</a>
+          <a href="tel:+19298132468" class="btn" style="border: 1px solid #0B1F33; color: #0B1F33; text-decoration: none; padding: 15px 26px; font-weight: 600">(929) 813-2468</a>
         </div>
       </div>
     </div>
@@ -254,18 +319,18 @@ input,select,textarea{font:inherit}
 
   <!-- AERIAL BAND -->
   <section class="spAerial" aria-label="Distribution center from above" style="color: #F4F1EA">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+    <div class="wrap sec" style="max-width: 1240px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
       <div style="max-width: 720px">
         <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: #C9A76A; font-weight: 600">Every asset class. One advisor.</p>
         <h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.12">From a single storefront to a regional distribution center, we structure the capital behind it.</h2>
       </div>
-      <a href="#quote" style="border: 1px solid #F4F1EA; color: #F4F1EA; text-decoration: none; padding: 16px 28px; font-weight: 600; letter-spacing: 0.02em">Start a conversation</a>
+      <a href="#quote" class="btn" style="border: 1px solid #F4F1EA; color: #F4F1EA; text-decoration: none; padding: 16px 28px; font-weight: 600; letter-spacing: 0.02em">Start a conversation</a>
     </div>
   </section>
 
   <!-- WHY -->
-  <section style="background: #F2EEE5; border-top: 1px solid #E7E3D9; border-bottom: 1px solid #E7E3D9">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
+  <section aria-label="Why work with us" style="background: #F2EEE5; border-top: 1px solid #E7E3D9; border-bottom: 1px solid #E7E3D9">
+    <div class="wrap sec" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
       
         <div>
           <div style="width: 32px; height: 2px; background: #7A5C2E; margin-bottom: 20px"></div>
@@ -295,45 +360,48 @@ input,select,textarea{font:inherit}
   </section>
 
   <!-- QUOTE -->
-  <section id="quote" style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 64px">
+  <section id="quote" class="wrap sec" style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 64px">
     <div style="flex: 1 1 320px; min-width: 0">
       <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: #7A5C2E; font-weight: 600">Submit a deal</p>
-      <h2 style="margin: 0 0 24px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1">Let's review your financing request.</h2>
-      <p style="margin: 0 0 36px; color: #4D5966">Share the basics and we'll respond within [ONE BUSINESS DAY] with an initial view on structure and lender appetite. Confidential and no obligation.</p>
+      <h2 style="margin: 0 0 24px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1">Let’s review your financing request.</h2>
+      <p style="margin: 0 0 36px; color: #4D5966">Share the basics and we’ll follow up personally with an initial view on structure and lender appetite. Confidential and no obligation.</p>
       <div style="display: flex; flex-direction: column; gap: 18px; font-size: 15px">
         <div><div style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #5B6673">Phone</div><a href="tel:+19298132468" style="text-decoration: none; font-size: 18px">(929) 813-2468</a></div>
         <div><div style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #5B6673">Email</div><a href="mailto:info@servepluscapital.com" style="text-decoration: none; font-size: 18px">info@servepluscapital.com</a></div>
         <div><div style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #5B6673">Location</div><span style="font-size: 18px">Brooklyn, NY</span></div>
       </div>
     </div>
-    <form method="POST" action="[FORM ENDPOINT URL]" style="flex: 999 1 560px; min-width: 0; background: #FFFFFF; border: 1px solid #E1DCD0; border-top: 3px solid #0B1F33; padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px 24px">
-      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Full name<input type="text" name="name" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
-      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Company<input type="text" name="company" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
-      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Email<input type="email" name="email" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
-      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Phone<input type="tel" name="phone" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
+    <form class="deal" id="deal-form" method="post" action="mailto:info@servepluscapital.com" enctype="text/plain" style="flex: 999 1 560px; min-width: 0; background: #FFFFFF; border: 1px solid #E1DCD0; border-top: 3px solid #0B1F33; padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px 24px">
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em"><span>Full name <span aria-hidden="true" style="color: #7A5C2E">*</span></span><input type="text" name="name" autocomplete="name" required style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Company<input type="text" name="company" autocomplete="organization" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em"><span>Email <span aria-hidden="true" style="color: #7A5C2E">*</span></span><input type="email" name="email" autocomplete="email" required style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Phone<input type="tel" name="phone" autocomplete="tel" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Property type
         <select name="type" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; background: #FFFFFF; min-height: 50px">
-          <option>Multifamily</option><option>Retail</option><option>Office</option><option>Industrial</option><option>Mixed-use</option><option>Hospitality</option><option>Self-storage</option><option>Other</option>
+          <option value="">Select one</option><option>Multifamily</option><option>Retail</option><option>Office</option><option>Industrial</option><option>Mixed-use</option><option>Hospitality</option><option>Self-storage</option><option>Other</option>
         </select>
       </label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Transaction type
         <select name="purpose" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; background: #FFFFFF; min-height: 50px">
-          <option>Acquisition</option><option>Refinance</option><option>Cash-out refinance</option><option>Construction</option><option>Bridge</option>
+          <option value="">Select one</option><option>Acquisition</option><option>Refinance</option><option>Cash-out refinance</option><option>Construction</option><option>Bridge</option>
         </select>
       </label>
-      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Requested loan amount<input type="text" name="amount" placeholder="e.g. $2,500,000" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Requested loan amount<input type="text" name="amount" inputmode="text" placeholder="e.g. $2,500,000" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Property location<input type="text" name="location" placeholder="City, State" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
       <label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Deal summary<textarea name="details" rows="4" placeholder="Purchase price or value, NOI, occupancy, timing…" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; resize: vertical; background: #FFFFFF"></textarea></label>
       <div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-        <p style="margin: 0; font-size: 13px; color: #5B6673; max-width: 420px">Submitting does not affect your credit. Information is kept confidential and used only to evaluate your request.</p>
-        <button type="submit" style="background: #0B1F33; color: #F4F1EA; border: 0; padding: 16px 32px; font-weight: 600; font-size: 16px; letter-spacing: 0.02em; cursor: pointer; min-height: 50px">Submit request</button>
+        <p style="margin: 0; font-size: 13px; color: #5B6673; max-width: 420px">This opens your email app with your details filled in, ready to send. Your information is kept confidential and used only to evaluate your request.</p>
+        <button type="submit" style="background: #0B1F33; color: #F4F1EA; border: 0; padding: 16px 32px; font-weight: 600; font-size: 16px; letter-spacing: 0.02em; cursor: pointer; min-height: 50px">Email my request</button>
       </div>
+      <p id="deal-status" role="status" style="grid-column: 1 / -1; margin: 0; font-size: 15px; color: #2B3A4A" hidden>Your email app should now be open with your request. Press send to finish. If nothing opened, write to <a href="mailto:info@servepluscapital.com">info@servepluscapital.com</a> or call <a class="nw" href="tel:+19298132468">(929) 813-2468</a>.</p>
     </form>
   </section>
 
+  </main>
+
   <!-- FOOTER -->
   <footer style="background: #071626; color: #A9B6C4; font-size: 14px">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 64px 32px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px">
+    <div class="wrap" style="max-width: 1240px; margin: 0 auto; padding: 64px 32px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px">
       <div>
         <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px"><svg width="36" height="36" viewBox="0 0 120 120" aria-hidden="true"><rect x="6" y="14" width="74" height="20" fill="#F4F1EA"></rect><rect x="6" y="14" width="20" height="50" fill="#F4F1EA"></rect><rect x="6" y="50" width="108" height="20" fill="#F4F1EA"></rect><rect x="94" y="50" width="20" height="56" fill="#F4F1EA"></rect><rect x="6" y="86" width="108" height="20" fill="#F4F1EA"></rect><rect x="46" y="0" width="14" height="120" fill="#C9A76A"></rect><rect x="98" y="2" width="10" height="30" fill="#C9A76A"></rect><rect x="88" y="12" width="30" height="10" fill="#C9A76A"></rect></svg><span style="font-family: Inter, system-ui, sans-serif; font-weight: 700; font-size: 21px; color: #F4F1EA; letter-spacing: -0.02em">ServePlus <span style="font-weight: 500; font-size: 12px; letter-spacing: 0.32em; color: #C9A76A">CAPITAL</span></span></div>
         <p style="margin: 0">Commercial mortgage brokerage serving real estate investors and owner-operators.</p>
@@ -352,12 +420,24 @@ input,select,textarea{font:inherit}
         <a href="#quote" style="color: #E6EBF0; text-decoration: none">Submit a deal</a>
       </div>
     </div>
-    <div style="max-width: 1240px; margin: 0 auto; padding: 24px 32px 40px; border-top: 1px solid rgba(169,182,196,0.2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px">
+    <div class="wrap" style="max-width: 1240px; margin: 0 auto; padding: 24px 32px 40px; border-top: 1px solid rgba(169,182,196,0.2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px">
       <p style="margin: 0; max-width: 760px">ServePlus Capital is a mortgage broker, not a lender. All financing is subject to lender approval, underwriting and property review. Rates and terms vary and are not guaranteed.</p>
-      <span>© 2026 ServePlus Capital</span>
+      <span>&copy; 2026 ServePlus Capital</span>
     </div>
   </footer>
 </div>
 <!-- Photos: Gautam Krishnan, Phil Desforges, Claus Pescha and Bernd Dittrich on Unsplash (Unsplash License) -->
+<script>
+document.getElementById('deal-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var d = new FormData(this);
+  var rows = [['Name','name'],['Company','company'],['Email','email'],['Phone','phone'],['Property type','type'],['Transaction type','purpose'],['Requested loan amount','amount'],['Property location','location'],['Deal summary','details']];
+  var body = rows.filter(function (x) { return (d.get(x[1]) || '').trim(); })
+    .map(function (x) { return x[0] + ': ' + d.get(x[1]).trim(); }).join('\r\n');
+  var subject = 'Financing request from ' + d.get('name').trim();
+  document.getElementById('deal-status').hidden = false;
+  window.location.href = 'mailto:info@servepluscapital.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+</script>
 </body>
 </html>
