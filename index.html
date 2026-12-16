@@ -21,14 +21,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/skyline-dusk.webp" as="image">
+<link rel="preload" href="images/hero-skyline.webp" as="image">
 <style>
 body{margin:0;background:#FAFAF7}
 a{color:#0B1F33}a:hover{color:#7A5C2E}
 input,select,textarea{font:inherit}
-.spHero{background:linear-gradient(rgba(11,31,51,.22),rgba(11,31,51,.3)),url(images/skyline-dusk.webp) right 62%/cover no-repeat}
+.spHero{background:url(images/hero-skyline.webp) right 62%/cover no-repeat}
 .spHero::before,.spHero::after{content:"";position:absolute;inset:0}
-.spHero::before{background:rgba(7,22,38,.9);clip-path:polygon(0 0,100% 0,100% 103px,66.5% 103px,56% 100%,0 100%)}
+.spHero::before{background:linear-gradient(rgba(7,22,38,.82),rgba(7,22,38,.55) 103px,rgba(7,22,38,0) 420px),linear-gradient(90deg,rgba(7,22,38,.9),rgba(7,22,38,.82) 50%,rgba(7,22,38,.22) 68%,rgba(7,22,38,.1))}
 .spHero::after{background:#C9A76A;clip-path:polygon(calc(66.5% - 12px) 103px,66.5% 103px,56% 100%,calc(56% - 12px) 100%)}
 .spProcess{background:linear-gradient(rgba(11,31,51,0.93),rgba(11,31,51,0.9)),url(images/skyline-day.webp) center 40%/cover no-repeat}
 .spDocks{background:url(images/warehouse-docks.webp) 60% center/cover no-repeat}
@@ -52,10 +52,10 @@ form.deal{grid-template-columns:1fr 1fr!important}
 .skip{position:absolute;left:-999px;top:0;z-index:9;background:#C9A76A;color:#0B1F33;padding:12px 20px}
 .skip:focus{left:0}
 @media(max-width:1000px){
- #top-hero{padding-bottom:330px!important}
- .spHero{background:linear-gradient(rgba(11,31,51,.15),rgba(11,31,51,.25)),url(images/skyline-dusk.webp) center bottom -110px/100% auto no-repeat #071626}
- .spHero::before{background:#071626;clip-path:polygon(0 0,100% 0,100% calc(100% - 270px),0 calc(100% - 200px))}
- .spHero::after{clip-path:polygon(0 calc(100% - 208px),100% calc(100% - 278px),100% calc(100% - 270px),0 calc(100% - 200px))}
+ #top-hero{padding-bottom:200px!important}
+ .spHero{background-position:78% center}
+ .spHero::before{background:linear-gradient(rgba(7,22,38,.84),rgba(7,22,38,.74) calc(100% - 190px),rgba(7,22,38,.1) calc(100% - 60px))}
+ .spHero::after{clip-path:polygon(0 calc(100% - 98px),100% calc(100% - 158px),100% calc(100% - 150px),0 calc(100% - 90px))}
  .aboutPhoto{max-width:none!important}
  .spAbout{min-height:380px!important}
 }
@@ -73,10 +73,9 @@ form.deal{grid-template-columns:1fr 1fr!important}
  nav .links a:not(.cta){padding:6px 0}
  nav .links a:nth-child(2){justify-self:center}
  nav .links a:nth-child(3){justify-self:end}
- #top-hero{padding-top:64px!important;padding-bottom:270px!important}
- .spHero{background-size:auto,auto 330px;background-position:0 0,75% calc(100% + 60px)}
- .spHero::before{clip-path:polygon(0 0,100% 0,100% calc(100% - 220px),0 calc(100% - 165px))}
- .spHero::after{clip-path:polygon(0 calc(100% - 172px),100% calc(100% - 227px),100% calc(100% - 220px),0 calc(100% - 165px))}
+ #top-hero{padding-top:64px!important;padding-bottom:165px!important}
+
+ .spHero::after{clip-path:polygon(0 calc(100% - 77px),100% calc(100% - 127px),100% calc(100% - 120px),0 calc(100% - 70px))}
  .sec{padding-top:72px!important;padding-bottom:72px!important}
  #loans{padding-bottom:64px!important}
  .spot{padding-bottom:72px!important}
