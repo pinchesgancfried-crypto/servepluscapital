@@ -31,8 +31,8 @@ input,select,textarea{font:inherit}
 .spDocks{background:url(images/warehouse-docks.webp) 60% center/cover no-repeat}
 .spApts{background:url(images/apartments.webp) 22% center/cover no-repeat}
 .spBuild{background:url(images/construction.webp) 45% center/cover no-repeat}
-.spCmbs{background:url(images/new-york-dusk.webp) 35% center/cover no-repeat}
-.spLife{background:url(images/modern-industrial.webp) 70% center/cover no-repeat}
+.spCmbs{background:url(images/new-york-dusk.webp) center 45%/cover no-repeat}
+.spComm{background:url(images/modern-industrial.webp) 70% center/cover no-repeat}
 .spAerial{background:linear-gradient(rgba(7,22,38,0.78),rgba(7,22,38,0.82)),url(images/warehouse-aerial.webp) center 35%/cover no-repeat}
 .spAbout{background:url(images/glass-towers.webp) center/cover no-repeat}
 </style>
@@ -60,6 +60,7 @@ form.deal{grid-template-columns:1fr 1fr!important}
 .skip{position:absolute;left:-999px;top:0;z-index:9;background:#C9A76A;color:#0B1F33;padding:12px 20px}
 .skip:focus{left:0}
 @media(max-width:1000px){
+ .spApts,.spComm{order:0!important}
  .aboutPhoto{max-width:none!important}
  .spAbout{min-height:380px!important}
 }
@@ -83,9 +84,8 @@ form.deal{grid-template-columns:1fr 1fr!important}
  #loans{padding-bottom:64px!important}
  .spot{padding-bottom:28px!important}
  .spot.last{padding-bottom:72px!important}
- .spApts{order:0!important}
- .spDocks,.spApts,.spBuild{min-height:260px!important}
- .spCmbs,.spLife{height:230px!important}
+ .spDocks,.spApts,.spBuild,.spComm{min-height:260px!important}
+ .spCmbs{height:230px!important;margin-bottom:20px!important}
  .finText{padding:32px 28px 36px!important}
  .spotText{padding:40px 28px!important}
  .spAbout{min-height:320px!important}
@@ -274,7 +274,7 @@ form.deal{grid-template-columns:1fr 1fr!important}
   </section>
 
   <!-- CONSTRUCTION SPOTLIGHT -->
-  <section aria-label="Construction financing" class="wrap spot last" style="max-width: 1240px; margin: 0 auto; padding: 0 32px 112px">
+  <section aria-label="Construction financing" class="wrap spot" style="max-width: 1240px; margin: 0 auto; padding: 0 32px 40px">
     <div style="display: flex; flex-wrap: wrap; background: #0B1F33; color: #F4F1EA">
       <div class="spBuild" role="img" aria-label="Commercial building under construction with tower cranes" style="flex: 1 1 460px; min-width: 0; min-height: 440px"></div>
       <div class="spotText" style="flex: 1 1 420px; min-width: 0; padding: 56px 52px">
@@ -292,6 +292,25 @@ form.deal{grid-template-columns:1fr 1fr!important}
     </div>
   </section>
 
+  <!-- COMMERCIAL SPOTLIGHT -->
+  <section aria-label="Commercial property financing" class="wrap spot last" style="max-width: 1240px; margin: 0 auto; padding: 0 32px 112px">
+    <div style="display: flex; flex-wrap: wrap; background: #0B1F33; color: #F4F1EA">
+      <div class="spComm" role="img" aria-label="Modern commercial building with landscaped entrance" style="order: 1; flex: 1 1 460px; min-width: 0; min-height: 440px"></div>
+      <div class="spotText" style="flex: 1 1 420px; min-width: 0; padding: 56px 52px">
+        <p style="margin: 0 0 14px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: #C9A76A; font-weight: 600">Commercial</p>
+        <h2 style="margin: 0 0 18px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 500; font-size: clamp(28px, 2.8vw, 38px); line-height: 1.12">Financing for office, retail and business properties</h2>
+        <p style="margin: 0 0 24px; color: #C3CDD7">Whether you lease the property to tenants or run your own business from it, we match the deal with lenders that finance that type of property.</p>
+        <ul style="list-style: none; margin: 0 0 32px; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+          <li style="display: flex; gap: 12px"><span style="width: 14px; height: 1px; background: #C9A76A; margin-top: 12px; flex: none"></span>Office, medical office, retail and mixed-use</li>
+          <li style="display: flex; gap: 12px"><span style="width: 14px; height: 1px; background: #C9A76A; margin-top: 12px; flex: none"></span>Investor and owner-occupied properties</li>
+          <li style="display: flex; gap: 12px"><span style="width: 14px; height: 1px; background: #C9A76A; margin-top: 12px; flex: none"></span>Purchase, refinance and cash-out</li>
+          <li style="display: flex; gap: 12px"><span style="width: 14px; height: 1px; background: #C9A76A; margin-top: 12px; flex: none"></span>SBA 7(a) and 504 for business owners</li>
+        </ul>
+        <a href="#quote" class="btn" style="display: inline-block; background: #C9A76A; color: #0B1F33; text-decoration: none; padding: 15px 26px; font-weight: 600; letter-spacing: 0.02em">Submit a commercial deal</a>
+      </div>
+    </div>
+  </section>
+
   <!-- SPECIALIZED FINANCE -->
   <section id="specialized" aria-label="Specialized finance" style="background: #F2EEE5; border-top: 1px solid #E7E3D9">
     <div class="wrap sec" style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
@@ -302,9 +321,9 @@ form.deal{grid-template-columns:1fr 1fr!important}
         </div>
         <p style="margin: 0; max-width: 420px; color: #4D5966">Some properties fit better outside a traditional bank loan. We help you compare the options and their trade-offs.</p>
       </div>
+      <div class="spCmbs" role="img" aria-label="New York City skyline at dusk" style="height: 400px; margin-bottom: 32px"></div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px">
       <div style="background: #FFFFFF; border: 1px solid #D9D2C3; display: flex; flex-direction: column">
-        <div class="spCmbs" role="img" aria-label="New York City skyline at dusk" style="height: 300px"></div>
         <div class="finText" style="padding: 40px 40px 44px">
           <h3 style="margin: 0 0 12px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.2">CMBS loans</h3>
           <p style="margin: 0 0 22px; color: #4D5966">Fixed-rate loans that are pooled and sold to investors. Lenders focus mainly on the property and its cash flow.</p>
@@ -316,7 +335,6 @@ form.deal{grid-template-columns:1fr 1fr!important}
         </div>
       </div>
       <div style="background: #FFFFFF; border: 1px solid #D9D2C3; display: flex; flex-direction: column">
-        <div class="spLife" role="img" aria-label="Modern industrial building with landscaped entrance" style="height: 300px"></div>
         <div class="finText" style="padding: 40px 40px 44px">
           <h3 style="margin: 0 0 12px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.2">Life company loans</h3>
           <p style="margin: 0 0 22px; color: #4D5966">Long-term loans from insurance companies, usually for high-quality, stabilized properties with moderate leverage.</p>
