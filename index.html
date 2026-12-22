@@ -46,6 +46,13 @@ nav a:not(.cta):hover,footer a:hover{color:#C9A76A!important}
 input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #0B1F33;outline-offset:0}
 input,select,textarea{width:100%;border-radius:0}
 form.deal{grid-template-columns:1fr 1fr!important}
+.thanks{flex:999 1 560px;min-width:0;min-height:460px;background:#0B1F33;color:#F4F1EA;border-top:6px solid #C9A76A;padding:56px 40px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;scroll-margin:24px}
+.thanks[hidden],form.deal[hidden]{display:none!important}
+.thanks h3{margin:28px 0 14px;font-family:"Source Serif 4",Georgia,serif;font-weight:500;font-size:clamp(36px,4.4vw,54px);line-height:1.1;overflow-wrap:anywhere}
+.thanks p{margin:0 0 14px;font-size:21px;max-width:460px}
+.thanks .small{font-size:16px;color:#C3CDD7}
+.thanks a{color:#E0BF82}
+.thanks button{margin-top:22px;background:none;border:1px solid #C9A76A;color:#F4F1EA;font:600 15px Inter,system-ui,sans-serif;padding:14px 24px;cursor:pointer}
 .skip{position:absolute;left:-999px;top:0;z-index:9;background:#C9A76A;color:#0B1F33;padding:12px 20px}
 .skip:focus{left:0}
 @media(max-width:1000px){
@@ -396,6 +403,13 @@ form.deal{grid-template-columns:1fr 1fr!important}
       <div aria-hidden="true" style="position: absolute; left: -9999px"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
       <p id="deal-status" role="status" tabindex="-1" style="grid-column: 1 / -1; margin: 0; font-size: 16px; color: #0B1F33"></p>
     </form>
+    <div id="deal-thanks" class="thanks" role="status" tabindex="-1" hidden>
+      <svg width="76" height="76" viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38" fill="#C9A76A"/><path d="M22 39.5l11 11 21-23" fill="none" stroke="#0B1F33" stroke-width="5"/></svg>
+      <h3><span class="nw">Thank you</span><span id="thanks-name"></span>.</h3>
+      <p>Your request was sent. We’ll follow up with you personally.</p>
+      <p class="small">Need to talk sooner? Call <a class="nw" href="tel:+19298132468">(929) 813-2468</a></p>
+      <button type="button" id="deal-again">Send another request</button>
+    </div>
   </section>
 
   </main>
@@ -444,8 +458,15 @@ document.getElementById('deal-form').addEventListener('submit', async function (
   button.disabled = false;
   button.textContent = 'Send my request';
   if (result && result.ok) {
+    var thanks = document.getElementById('deal-thanks');
+    var first = data.get('name').trim().split(/\s+/)[0];
+    document.getElementById('thanks-name').textContent = first ? ', ' + first : '';
     form.reset();
-    status.textContent = 'Thank you. Your request was sent, and we’ll follow up with you personally.';
+    form.hidden = true;
+    thanks.hidden = false;
+    thanks.focus({ preventScroll: true });
+    thanks.scrollIntoView({ block: 'center' });
+    return;
   } else if (result && result.fixable) {
     status.textContent = result.message;
   } else {
@@ -459,6 +480,12 @@ document.getElementById('deal-form').addEventListener('submit', async function (
     status.append('Sorry, your request didn’t go through. Please ', link, ' or call (929) 813-2468.');
   }
   status.focus();
+});
+document.getElementById('deal-again').addEventListener('click', function () {
+  var form = document.getElementById('deal-form');
+  document.getElementById('deal-thanks').hidden = true;
+  form.hidden = false;
+  form.querySelector('input').focus();
 });
 </script>
 </body>
