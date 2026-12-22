@@ -371,29 +371,30 @@ form.deal{grid-template-columns:1fr 1fr!important}
         <div><div style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #5B6673">Location</div><span style="font-size: 18px">Brooklyn, NY</span></div>
       </div>
     </div>
-    <form class="deal" id="deal-form" method="post" action="mailto:info@servepluscapital.com" enctype="text/plain" style="flex: 999 1 560px; min-width: 0; background: #FFFFFF; border: 1px solid #E1DCD0; border-top: 3px solid #0B1F33; padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px 24px">
+    <form class="deal" id="deal-form" method="post" action="/api/deal" style="flex: 999 1 560px; min-width: 0; background: #FFFFFF; border: 1px solid #E1DCD0; border-top: 3px solid #0B1F33; padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px 24px">
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em"><span>Full name <span aria-hidden="true" style="color: #7A5C2E">*</span></span><input type="text" name="name" autocomplete="name" required style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Company<input type="text" name="company" autocomplete="organization" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em"><span>Email <span aria-hidden="true" style="color: #7A5C2E">*</span></span><input type="email" name="email" autocomplete="email" required style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Phone<input type="tel" name="phone" autocomplete="tel" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Property type
         <select name="type" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; background: #FFFFFF; min-height: 50px">
-          <option value="">Select one</option><option>Multifamily</option><option>Retail</option><option>Office</option><option>Industrial</option><option>Mixed-use</option><option>Hospitality</option><option>Self-storage</option><option>Other</option>
+          <option value="">Select one</option><option>Multifamily</option><option>Retail</option><option>Office</option><option>Medical office</option><option>Industrial</option><option>Mixed-use</option><option>Hospitality</option><option>Self-storage</option><option>Other</option>
         </select>
       </label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Transaction type
         <select name="purpose" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; background: #FFFFFF; min-height: 50px">
-          <option value="">Select one</option><option>Acquisition</option><option>Refinance</option><option>Cash-out refinance</option><option>Construction</option><option>Bridge</option>
+          <option value="">Select one</option><option>Acquisition</option><option>Refinance</option><option>Cash-out refinance</option><option>Construction</option><option>Bridge</option><option>SBA 7(a) / 504</option>
         </select>
       </label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Requested loan amount<input type="text" name="amount" inputmode="text" placeholder="e.g. $2,500,000" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Property location<input type="text" name="location" placeholder="City, State" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; min-height: 22px; background: #FFFFFF"></label>
       <label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em">Deal summary<textarea name="details" rows="4" placeholder="Purchase price or value, NOI, occupancy, timing…" style="padding: 13px 14px; border: 1px solid #C9C3B5; font-weight: 400; font-size: 16px; resize: vertical; background: #FFFFFF"></textarea></label>
       <div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-        <p style="margin: 0; font-size: 13px; color: #5B6673; max-width: 420px">This opens your email app with your details filled in, ready to send. Your information is kept confidential and used only to evaluate your request.</p>
-        <button type="submit" style="background: #0B1F33; color: #F4F1EA; border: 0; padding: 16px 32px; font-weight: 600; font-size: 16px; letter-spacing: 0.02em; cursor: pointer; min-height: 50px">Email my request</button>
+        <p style="margin: 0; font-size: 13px; color: #5B6673; max-width: 420px">Your information is kept confidential and used only to evaluate your request. Please don’t include Social Security or bank account numbers. See our <a href="/privacy">privacy policy</a>.</p>
+        <button type="submit" style="background: #0B1F33; color: #F4F1EA; border: 0; padding: 16px 32px; font-weight: 600; font-size: 16px; letter-spacing: 0.02em; cursor: pointer; min-height: 50px">Send my request</button>
       </div>
-      <p id="deal-status" role="status" style="grid-column: 1 / -1; margin: 0; font-size: 15px; color: #2B3A4A" hidden>Your email app should now be open with your request. Press send to finish. If nothing opened, write to <a href="mailto:info@servepluscapital.com">info@servepluscapital.com</a> or call <a class="nw" href="tel:+19298132468">(929) 813-2468</a>.</p>
+      <div aria-hidden="true" style="position: absolute; left: -9999px"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p id="deal-status" role="status" tabindex="-1" style="grid-column: 1 / -1; margin: 0; font-size: 16px; color: #0B1F33"></p>
     </form>
   </section>
 
@@ -422,21 +423,42 @@ form.deal{grid-template-columns:1fr 1fr!important}
     </div>
     <div class="wrap" style="max-width: 1240px; margin: 0 auto; padding: 24px 32px 40px; border-top: 1px solid rgba(169,182,196,0.2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px">
       <p style="margin: 0; max-width: 760px">ServePlus Capital is a mortgage broker, not a lender. All financing is subject to lender approval, underwriting and property review. Rates and terms vary and are not guaranteed.</p>
-      <span>&copy; 2026 ServePlus Capital</span>
+      <span><a href="/privacy" style="color: #E6EBF0">Privacy policy</a> &nbsp; &copy; 2026 ServePlus Capital</span>
     </div>
   </footer>
 </div>
 <!-- Photos: Gautam Krishnan, Phil Desforges, Claus Pescha and Bernd Dittrich on Unsplash (Unsplash License) -->
 <script>
-document.getElementById('deal-form').addEventListener('submit', function (e) {
+document.getElementById('deal-form').addEventListener('submit', async function (e) {
   e.preventDefault();
-  var d = new FormData(this);
-  var rows = [['Name','name'],['Company','company'],['Email','email'],['Phone','phone'],['Property type','type'],['Transaction type','purpose'],['Requested loan amount','amount'],['Property location','location'],['Deal summary','details']];
-  var body = rows.filter(function (x) { return (d.get(x[1]) || '').trim(); })
-    .map(function (x) { return x[0] + ': ' + d.get(x[1]).trim(); }).join('\r\n');
-  var subject = 'Financing request from ' + d.get('name').trim();
-  document.getElementById('deal-status').hidden = false;
-  window.location.href = 'mailto:info@servepluscapital.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  var form = this, button = form.querySelector('button'), status = document.getElementById('deal-status');
+  var data = new FormData(form), result = null;
+  button.disabled = true;
+  button.textContent = 'Sending…';
+  status.textContent = '';
+  try {
+    var res = await fetch('/api/deal', { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+    result = await res.json();
+    result.fixable = res.status === 400 || res.status === 413 || res.status === 429;
+  } catch (err) {}
+  button.disabled = false;
+  button.textContent = 'Send my request';
+  if (result && result.ok) {
+    form.reset();
+    status.textContent = 'Thank you. Your request was sent, and we’ll follow up with you personally.';
+  } else if (result && result.fixable) {
+    status.textContent = result.message;
+  } else {
+    // Sending failed: keep what they typed and offer their own email app instead.
+    var labels = [['Name','name'],['Company','company'],['Email','email'],['Phone','phone'],['Property type','type'],['Transaction type','purpose'],['Requested loan amount','amount'],['Property location','location'],['Deal summary','details']];
+    var body = labels.filter(function (x) { return (data.get(x[1]) || '').trim(); })
+      .map(function (x) { return x[0] + ': ' + data.get(x[1]).trim(); }).join('\r\n');
+    var link = document.createElement('a');
+    link.href = 'mailto:info@servepluscapital.com?subject=' + encodeURIComponent('Financing request from ' + data.get('name').trim()) + '&body=' + encodeURIComponent(body);
+    link.textContent = 'send it from your email app';
+    status.append('Sorry, your request didn’t go through. Please ', link, ' or call (929) 813-2468.');
+  }
+  status.focus();
 });
 </script>
 </body>
